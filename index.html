@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bookstore</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+.frame1{
+    height: 50px;
+    text-align: center;
+    justify-content: center;
+    background: hsl(239, 95%, 17%);
+    display: flex;
+}
+.pic1{
+    height: 20px;
+    width: 50px;
+}
+.text1{
+    font-size: 12px;
+    color: white;
+}
+.minitext{
+    align-items: center;
+    margin-top: 15px;
+}
+.minitext01{
+    align-items: center;
+    margin-top: 15px;
+}
+.search-box input{
+    height:25px;
+    border-radius: 10px;
+    background-color: white
+}
+.search-box button{
+     height:25px;
+     border-radius: 10px;
+     background-color: blue;
+     border-color: blue;
+}
+.frame3{
+    height: 70px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    background: rgb(44, 42, 199);
+}
+.minitext3{
+    align-items: center;
+    margin-top: 5px;
+}
+.text3{
+    font-size: 15px;
+    color: beige;
+}
+.symbols3{
+    color: beige;
+}
+.picture{
+    border-radius: 15px;
+    display: flex;
+    margin-top: 20px;
+}
+.bfframe{
+    align-items: center;
+    justify-content: center;
+    font-weight: bolder;
+    text-align: center;
+}
+.frame4{
+    height: 500px;
+    margin-top: 25px;
+    background: rgb(8, 8, 58);
+    align-items:center;
+    justify-content: space-around;
+    border-radius: 50px;
+    display: flex;
+
+}
+.pict4{
+    height:350px;
+    align-items: center;
+    border-radius: 25px;
+    margin-left: 20px;
+}
+.pict42{
+    height: 450px;
+    align-items: center;
+    border-radius: 25px;
+}
+.text4{
+    font-size: 15px;
+    font-weight: bold;
+    color: azure;
+}
+.text42{
+    font-size: 20px;
+    font-style: italic;
+    color: aliceblue;
+}
+.text43{
+    font-size: 10px;
+    font-style: oblique;
+    color: beige;
+    text-align: right;
+}
+.frame5{
+    height: 500px;
+    margin-top: 25px;
+    background: rgb(58, 50, 16);
+    align-items:center;
+    justify-content: space-around;
+    border-radius: 50px;
+    display: flex;
+}
+</style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="frame1 col-12">
+                <div class="pic1 col-1">
+                    <img src="">
+                </div>
+                <div class="minitext col-2"><p class="text1">ORIGINALS</p></div>
+                <div class="minitext col-2" ><p class="text1">CATEGORIGIES</p></div>
+                <div class="minitext col-2"><p class="text1">RANKINGS</p></div>
+                <div class="minitext01 col-4">
+                    <div class="input-group search-box">
+                        <input type="text" class="form-control" placeholder="Search a book...">
+                        <button class="btn btn-primary"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="frame3 col-12">
+                <div class="minitext3 col-2">
+                   <div class="symbols3"><p>合</p></div>
+                   <div class="text3"><p>HOME</p></div>
+                </div>
+                <div class="minitext3 col-2">
+                    <div class="symbols3"><p>✉️</p></div>
+                    <div class="text3"><p>MESSAGE</p></div>
+                </div>
+                <div class="minitext3 col-2">
+                    <div class="symbols3"><p>⎙</p></div>
+                    <div class="text3"><p>SAVED</p></div>
+                </div>
+                <div class="minitext3 col-2">
+                    <div class="symbols3"><p>♥︎</p></div>
+                    <div class="text3"><p>FAVOURITES♡</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="raw">
+            <div style="margin-top: 25px;"></div>
+            <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/gonewith.jpg" class="d-block w-100 col-12" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Gone with the Wind</h5>
+        <p>A sweeping historical romance set during the American Civil War, centered on strong-willed Scarlett O’Hara as she fights for survival, love, and power.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/littlewomen.jpg" class="d-block w-100 col-12" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Little Women</h5>
+        <p>A warm coming-of-age tale following four March sisters as they grow from childhood to adulthood, facing love, ambition, loss, and family loyalty.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/pride.jpg" class="d-block w-100 col-12" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Pride and Prejudice</h5>
+        <p>A sharp, witty story about love, class, and misunderstanding, where Elizabeth Bennet and Mr. Darcy must overcome pride and prejudice to see each other clearly.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+        </div>
+    </div>
+        <div class="container">
+        <div class="raw">
+            <div class="bfframe col-12">
+                <h2 style="font-weight: bolder;">TRENDING&POPULAR</h2>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="raw">
+            <div class="picture">
+            <div class="card" style="width: 18rem;">
+                <img src="images/wind2.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Gone with the wind</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="images/flowersfor.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Flowers for Algernon</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="images/murder.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Murder in the orient express</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="images/48.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">48 laws of power</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="images/GGGM.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">A good girl's guide to murder</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="raw">
+            <div class="bfframe col-12">
+                <h2 style="font-weight: bolder;">NEWLY RELEASED ORIGINALS</h2>
+            </div>
+        </div>
+    </div>
+     <div class="container">
+        <div class="raw">
+            <div class="picture">
+            <div class="card" style="width: 18rem;">
+                <img src="images/wilderg.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Wilder girls</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="images/theyboth.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">They both die at the end</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="images/six.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Six of crows</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="images/nw.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Norwegian wood</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img src="images/lp.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">The little prince</h5>
+                    <a href="#" class="btn btn-primary">Read</a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="raw">
+            <div class="bfframe col-12">
+                <h2 style="font-weight: bolder;">TOP NOVEL OF THE MONTH</h2>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="raw">
+            <div class="frame4 col-12">
+                <div>
+                    <img src="images/orv1.jpg" class="pict4 col-12">
+                    <p class="text4">Omniscient reader's viewpoint</p>
+                    <p class="text42">"Tell me you fool.If i continue to regress , will i ever get to meet you again?" </p>
+                    <p class="text43">Yoo Joonghuyk</p>
+                </div>
+                <div>
+                    <img src="images/orv2.jpg" class="pict42 col-12">
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="container">
+        <div class="raw">
+            <div class="bfframe col-12">
+                <h2 style="font-weight: bolder;">TOP BOOK OF THE MONTH</h2>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="raw">
+            <div class="frame5 col-12">
+                <div>
+                    <img src="images/72.jpeg" class="pict4 col-12">
+                    <p class="text4">7 Habits of highly effective teens</p>
+                    <p class="text42">“Always be the first rate version of yourself , instead of second rate version of somebody else.”</p>
+                    <p class="text43">Judy Garland</p>
+                </div>
+                <div>
+                    <img src="images/71.jpg" class="pict42 col-12">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+
+</html>
